@@ -19,14 +19,18 @@ export default defineNuxtConfig({
       titleTemplate: `%s %separator %siteName`,
       templateParams: {
         separator: '|',
-        siteName: process.env.NUXT_PUBLIC_SITE_NAME || 'Deska',
+        siteName: process.env.NUXT_PUBLIC_SITE_NAME || 'SendPilots',
       },
     },
   },
   runtimeConfig: {
     public: {
-      siteName: 'Deska',
-      siteUrl: 'http:/localhost:3000',
+      siteName: 'SendPilots',
+      siteUrl: 'http://localhost:3000',
+      apiUrl: process.env.NUXT_PUBLIC_API_URL || 'http://localhost:8000',
+      supabaseUrl: process.env.NUXT_PUBLIC_SUPABASE_URL || '',
+      supabaseAnonKey: process.env.NUXT_PUBLIC_SUPABASE_ANON_KEY || '',
+      flowAgentUrl: process.env.NUXT_PUBLIC_FLOW_AGENT_URL || 'http://localhost:3001',
     },
   },
   css: ['~/assets/css/main.css'],
@@ -41,10 +45,10 @@ export default defineNuxtConfig({
   },
   icon: {
     serverBundle: {
-      collections: ['lucide'],
+      collections: ['lucide', 'logos'],
     },
     clientBundle: {
-      icons: ['logos:google-icon'],
+      icons: ['logos:google-icon', 'logos:microsoft'],
     },
   },
   googleFonts: {
