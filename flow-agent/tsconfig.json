@@ -1,19 +1,14 @@
 {
-  "name": "sendpilots-flow-agent",
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "start": "node dist/server.js",
-    "build": "tsc"
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "./dist",
+    "rootDir": "./src"
   },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.30.0",
-    "fastify": "^5.0.0",
-    "zod": "^3.24.1"
-  },
-  "devDependencies": {
-    "tsx": "^4.0.0",
-    "typescript": "^5.5.0"
-  }
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
 }

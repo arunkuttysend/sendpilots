@@ -1,6 +1,7 @@
 {
-  "name": "flow-agent",
+  "name": "sendpilots-flow-agent",
   "version": "1.0.0",
+  "description": "FlowGPT AI Agent for SendPilots",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
@@ -10,10 +11,11 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.30.0",
     "fastify": "^5.0.0",
+    "@fastify/cors": "^10.0.0",
     "zod": "^3.24.1"
   },
   "devDependencies": {
-    "tsx": "^4.0.0",
+    "tsx": "^4.19.0",
     "typescript": "^5.5.0"
   }
 }
